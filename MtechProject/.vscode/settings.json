@@ -1,0 +1,9 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "python.analysis.typeCheckingMode": "basic",
+  "files.exclude": {
+    "**/target": true,
+    "**/node_modules": true,
+    "**/__pycache__": true
+  }
+}

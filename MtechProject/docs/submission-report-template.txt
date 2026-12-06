@@ -1,0 +1,78 @@
+MTECH PROJECT REPORT TEMPLATE - OFAC PAYMENT SCREENING
+
+1. Title
+A Hybrid AI Framework for OFAC Payment Screening with Analyst Auditability
+
+2. Abstract (150-250 words)
+- Problem and business relevance
+- Approach summary
+- Key results (precision/recall/F1)
+- Contribution
+
+3. Problem Statement
+- Why sanctions screening is difficult
+- False positives and compliance burden
+- Need for explainable, auditable screening
+
+4. Objectives
+- Build end-to-end OFAC screening platform
+- Compare baseline and hybrid models
+- Provide analyst workflow and immutable audit trail
+
+5. Literature Survey
+- Traditional fuzzy matching in sanctions screening
+- ML and embedding-based entity matching
+- Explainable AI and compliance requirements
+
+6. System Architecture
+- Java backend, Python ML service, React frontend
+- Data flow: payment request -> screening -> queue -> decision -> audit
+- Deployment options: local, Docker, PostgreSQL profile
+
+7. Methodology
+- OFAC data ingestion and normalization
+- Matching strategies:
+  a) Baseline similarity threshold
+  b) Hybrid score (similarity + jurisdiction + amount)
+- Decision thresholds and workflow statuses
+
+8. Implementation Details
+- APIs and modules implemented
+- Persistence model and Flyway migrations
+- Analyst decision and audit attribution
+
+9. Experimental Setup
+- Dataset file: ml-service/evaluation/test_cases.csv
+- Evaluation script: ml-service/evaluation/run_evaluation.py
+- Metrics:
+  Precision = TP / (TP + FP)
+  Recall = TP / (TP + FN)
+  F1 = 2PR / (P + R)
+  Accuracy = (TP + TN) / N
+  False Positive Rate = FP / (FP + TN)
+
+10. Results and Analysis
+- Baseline metrics table
+- Hybrid metrics table
+- Delta analysis (F1 improvement, FPR reduction)
+- Business interpretation: reduced manual review burden
+
+11. Conclusion
+- Summary of outcomes
+- Limitations
+- Compliance and operational impact
+
+12. Future Work
+- Alias and transliteration expansion
+- Embedding-based matching
+- JWT-based identity and role controls
+- Cloud deployment and load testing
+
+13. References
+- OFAC documentation
+- Relevant papers and standards
+
+14. Appendix
+- Sample API payloads
+- Run steps
+- Screenshots of queue/audit UI

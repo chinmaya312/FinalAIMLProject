@@ -1,0 +1,19 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start OFAC Stack",
+			"type": "shell",
+			"command": "docker",
+			"args": [
+				"compose",
+				"-f",
+				"infra/docker-compose.yml",
+				"up",
+				"--build"
+			],
+			"isBackground": true,
+			"group": "build"
+		}
+	]
+}

@@ -1,0 +1,5 @@
+pytest
+httpx
+matplotlib
+anthropic  # optional, only for CASE_ASSISTANT_MODE=llm
+sentence-transformers  # optional, for tiers 3-4

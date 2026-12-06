@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: ${POSTGRES_URL:jdbc:postgresql://localhost:5432/ofac_screening}
+    username: ${POSTGRES_USER:ofac_user}
+    password: ${POSTGRES_PASSWORD:ofac_password}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  h2:
+    console:
+      enabled: false

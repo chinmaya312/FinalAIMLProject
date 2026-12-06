@@ -1,0 +1,208 @@
+:root {
+  color-scheme: light;
+  --bg: #f4efe6;
+  --panel: #fffaf2;
+  --ink: #1e293b;
+  --accent: #9a3412;
+  --accent-soft: #fed7aa;
+  --border: #e2d6c2;
+  --danger: #b91c1c;
+  --review: #b45309;
+  --clear: #166534;
+  font-family: "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #fff7ed 0%, var(--bg) 45%, #eadfce 100%);
+  color: var(--ink);
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 40px 24px 56px;
+}
+
+.hero-panel {
+  max-width: 900px;
+  margin: 0 auto 28px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 12px;
+  color: var(--accent);
+}
+
+.hero-panel h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 4vw, 4rem);
+}
+
+.lead {
+  max-width: 640px;
+  font-size: 1.05rem;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background: rgba(255, 250, 242, 0.92);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 18px 50px rgba(71, 56, 30, 0.08);
+}
+
+.form-card {
+  display: grid;
+  gap: 14px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field span {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+input {
+  border: 1px solid #d6c6af;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 0.98rem;
+  background: #fff;
+}
+
+button {
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 18px;
+  font-size: 1rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #c2410c, #ea580c);
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.status-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.pill.review {
+  background: #ffedd5;
+  color: var(--review);
+}
+
+.pill.clear {
+  background: #dcfce7;
+  color: var(--clear);
+}
+
+.pill.escalate {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.pill.neutral {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.error-text {
+  color: var(--danger);
+}
+
+ul {
+  padding-left: 18px;
+}
+
+.queue-card {
+  max-width: 1100px;
+  margin: 24px auto 0;
+}
+
+.secondary-btn {
+  background: #334155;
+  padding: 10px 16px;
+}
+
+.queue-controls select {
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: #fff;
+  color: #0f172a;
+}
+
+.queue-list {
+  display: grid;
+  gap: 14px;
+}
+
+.queue-item {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px;
+  background: #fff;
+}
+
+.queue-item p {
+  margin: 8px 0;
+}
+
+.action-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.action-row button {
+  padding: 10px 14px;
+  font-size: 0.9rem;
+}
+
+.audit-panel {
+  margin-top: 20px;
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+}
+
+.audit-panel ul {
+  margin-top: 8px;
+  display: grid;
+  gap: 8px;
+}
